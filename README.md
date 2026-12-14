@@ -3,13 +3,13 @@
 
 ## 👋 About Me
 
-I'm Sujeet, a B.E. graduate in Electronics & Communication Engineering (2026) and a fresher looking for my first opportunity in software development. My focus is Java backend and full-stack development, and I build real projects to prove my skills rather than just listing them.
+I'm Sujeet, a B.E. graduate in Electronics & Communication Engineering (2026) and a fresher looking for my first opportunity in software development. My focus is Java backend developer, and I build real projects to prove my skills rather than just listing them.
 
 I'm looking for a team where I can contribute, learn from experienced engineers and keep growing as a developer.
 
 ## 🧰 What I Bring
 
-- ☕  **Java backend development:** solid Java, OOP and SQL fundamentals, applied to Spring Boot REST APIs, JWT security and MySQL in CodeGavel and ResumeLens
+- ☕  **Java backend development:** solid Java, OOP and SQL fundamentals, applied to Spring Boot REST APIs, JWT security and MySQL in CodeJAE and RefyCV
 - 🧠  **Problem solving:** 270+ DSA problems solved across LeetCode and GeeksforGeeks, with attention to time and space complexity
 - 🔐  **Security-aware design:** JWT authentication and Docker-sandboxed execution of untrusted code
 - ✅  **Testing mindset:** JUnit 5 tests for edge cases such as Java vs. JavaScript skill matching
@@ -21,7 +21,7 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
 
 | | |
 |---|---|
-| 💼 **Roles** | Java Backend Developer · Full-Stack Developer · Software Engineer (Fresher / Trainee) |
+| 💼 **Roles** | Java Backend Developer · Software Engineer (Fresher / Trainee) |
 | 🧑‍🎓 **Also open to** | Internships and project collaborations |
 | 🧭 **Stack focus** | Java · Spring Boot · React · MySQL · Docker |
 
@@ -32,14 +32,14 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚖️ CodeGavel — Online Code Judge &nbsp;🚧 <em>In Progress</em></h3>
+      <h3>⚖️ CodeJAE — Online Code Judge &nbsp;🚧 <em>In Progress</em></h3>
       <p><em>Java · Spring Boot · Docker · Redis · MySQL · JWT · React</em></p>
       <p>My flagship project: a full-stack online judge and coding practice platform. Java solutions are compiled, tested against predefined cases and graded into five verdicts (Accepted, Wrong Answer, Compilation Error, Runtime Error, Time Limit Exceeded), with a System Error status for internal failures. Submissions are queued in Redis, picked up by a background worker and run in a locked-down Docker container (no network, CPU/memory/process limits, dropped capabilities, non-root user). Spring Security and JWT protect the API, and the React front end uses the Monaco Editor.
       <br><b>Currently building:</b> C++, C and Python execution support, a curated problem library and production deployment.
       <br><a href="https://github.com/Sujeet-sk/CodeGavel">→ View Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔍 ResumeLens — AI Resume Matcher</h3>
+      <h3>🔍 RefyCV — AI Resume Matcher</h3>
       <p><em>Java · Spring Boot · React · Gemini API · JUnit 5</em></p>
       <p>A full-stack resume-to-job-description analyzer. Upload a PDF, DOCX or TXT resume to get a fit score with matched and missing skills, using normalized, word-boundary matching (Java never matches JavaScript). The Gemini API adds tailored bullet suggestions that follow a strict JSON schema, are validated with a safe fallback and never fabricate experience. The stateless Spring Boot API keeps the Gemini key server-side, and JUnit 5 tests cover the matching edge cases.
       <br><a href="https://github.com/Sujeet-sk/ResumeLens">→ View Repository</a></p>
