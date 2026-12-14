@@ -78,7 +78,6 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
     <td width="22%"><b>☕ Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
     </td>
@@ -149,7 +148,6 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
 - 🏅  GATE 2025 qualified in Electronics & Communication Engineering
 - 🥈  2nd Prize in Academics at Chandigarh University for outstanding performance
 - 📜  Certificate of Appreciation as Class Representative (2024–25)
-- 🧩  Selected participant in QuizOff 2026 among 525,000+ students
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
 
@@ -163,14 +161,14 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
 ## 🤝 Let's Connect
 
 <p align="center">
-  Fresher with hands-on Java and full-stack project experience. If you're hiring for a <b>Java backend / full-stack</b> role, or want to collaborate on a project, I'd love to hear from you.
+  Fresher with hands-on Java and springboot project experience. If you're hiring for a <b>Java backend / software engineer</b> role, or want to collaborate on a project, I'd love to hear from you.
 </p>
 
 <p align="center">
   <a href="mailto:sujeet.13kr@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/sujeet-kumar-55659a289/">
+  <a href="https://github.com/Sujeet-sk">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://leetcode.com/u/Sujeet_sk/">
