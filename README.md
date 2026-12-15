@@ -1,11 +1,17 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sujeet%20Kumar&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=30&fontAlign=50&desc=Engineering%20Mindset%20%7C%20Software%20Craft&descSize=20&descAlignY=55" alt="header"/> <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=24&pause=1000&color=FF6EC7&center=true&vCenter=true&width=650&lines=Secure+by+Design.+Tested+by+Default;Java+%26+Full-Stack+Development;Where+Algorithms+Meet+Real+Applications;Building+CodeGavel+%F0%9F%9A%A7" alt="Typing SVG"/> </p> <p align="center"> <a href="https://www.linkedin.com/in/sujeet-kumar13/">
+<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=24&pause=1000&color=FF6EC7&center=true&vCenter=true&width=650&lines=Secure+by+Design.+Tested+by+Default;Java+%26+Full-Stack+Development;Where+Algorithms+Meet+Real+Applications;Building+CodeJAE+%F0%9F%9A%A7" alt="Typing SVG"/> </p> <p align="center"> <a href="https://www.linkedin.com/in/sujeet-kumar13/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="mailto:sujeet.13kr@gmail.com"> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a> <a href="https://leetcode.com/u/Sujeet_sk/"> <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/> </a> <a href="https://www.geeksforgeeks.org/profile/sujeetsk"> <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/> </a> </p> <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
-👋 About Me
-I'm Sujeet, a B.E. graduate in Electronics & Communication Engineering (2026) and a fresher looking for my first opportunity in software development. My focus is Java backend developer, and I build real projects to prove my skills rather than just listing them.
+
+
+## 👋 About Me
+
+I'm Sujeet, a B.E. graduate in Electronics & Communication Engineering (2026) and a fresher looking for my first opportunity in software development. My focus is Java backend development, and I build real projects to prove my skills rather than just listing them.
 
 I'm looking for a team where I can contribute, learn from experienced engineers and keep growing as a developer.
-🧰 What I Bring
+
+
+## 🧰 What I Bring
+
 - ☕  Java backend development: solid Java, OOP and SQL fundamentals, applied to Spring Boot REST APIs, JWT security and MySQL in CodeJAE and RefyCV
 - 🧠  Problem solving: 270+ DSA problems solved across LeetCode and GeeksforGeeks, with attention to time and space complexity
 - 🔐  Security-aware design: JWT authentication and Docker-sandboxed execution of untrusted code
@@ -13,12 +19,18 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
 - 🔧  Git and GitHub: every project version-controlled and published on GitHub with a documented repository
 - 🤝  Teamwork and leadership: led a team of four on an embedded systems project
 - 🎓  Strong academics: CGPA 8.46/10 and GATE 2025 qualified
-🎯 Roles I'm Looking For
-	
-💼 Roles	Java Backend Developer · Software Engineer (Fresher / Trainee)
-🧑‍🎓 Also open to	Internships and project collaborations
-🧭 Stack focus	Java · Spring Boot · React · MySQL · Docker
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>🎯 Featured Projects
+## 🎯 Roles I'm Looking For
+
+| | |
+|---|---|
+| 💼 **Roles** | Java Backend Developer · Software Engineer (Fresher / Trainee) |
+| 🧑‍🎓 **Also open to** | Internships and project collaborations |
+| 🧭 **Stack focus** | Java · Spring Boot · React · MySQL · Docker |
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
+
+## 🎯 Featured Projects
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -43,27 +55,21 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
       <br><a href="https://github.com/Sujeet-sk/employee-management-system">→ View Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>✅ TaskFlow — Task Manager</h3>
-      <p><em>HTML5 · CSS3 · JavaScript</em></p>
-      <p>A responsive task-management dashboard built in vanilla JavaScript. It supports full CRUD with categories, priorities, search and date-based filters, saves data in the browser with localStorage, and shows live statistics and a weekly analytics chart driven entirely by DOM manipulation.
-      <br><a href="https://github.com/Sujeet-sk/ToDo-App">→ View Repository</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>📚 DSA Repository</h3>
       <p><em>Java · Problem Solving</em></p>
       <p>A growing collection of 270+ Data Structures & Algorithms solutions across LeetCode and GeeksforGeeks, organized by topic with a focus on time and space complexity analysis.
       <br><a href="https://github.com/Sujeet-sk/Data-Structures-and-Algorithms">→ View Repository</a></p>
     </td>
   </tr>
-</table><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>🛠️ Tech Stack
+</table><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
+
+## 🛠️ Tech Stack
+
 <table>
   <tr>
     <td width="22%"><b>☕ Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
     </td>
   </tr>
@@ -95,7 +101,6 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
   <tr>
     <td><b>🧪 Dev, Testing &amp; DevOps</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
       <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
@@ -118,17 +123,29 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
     </td>
   </tr>
-</table><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>🎓 Education
+</table><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
+
+## 🎓 Education
+
 B.E. in Electronics & Communication Engineering — Chandigarh University, Mohali  ·  Aug 2022 – May 2026  ·  CGPA 8.46/10
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>🎖️ Achievements
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
+
+## 🎖️ Achievements
+
 - 🏅  GATE 2025 qualified in Electronics & Communication Engineering
 - 🥈  2nd Prize in Academics at Chandigarh University for outstanding performance
 - 📜  Certificate of Appreciation as Class Representative (2024–25)
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>📊 GitHub Analytics
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
+
+## 📊 GitHub Analytics
+
 <div align="center"><img height="165" src="https://streak-stats.demolab.com?user=Sujeet-sk&theme=radical&hide_border=true" alt="GitHub Streak" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sujeet-sk&layout=compact&hide_border=true&theme=radical&langs_count=8" alt="Top Languages" /></div><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>🤝 Let's Connect
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sujeet-sk&layout=compact&hide_border=true&theme=radical&langs_count=8" alt="Top Languages" /></div><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
+
+## 🤝 Let's Connect
+
 <p align="center">
-  Fresher with hands-on Java and springboot project experience. If you're hiring for a <b>Java backend / software engineer</b> role, or want to collaborate on a project, I'd love to hear from you.
+  Fresher with hands-on Java and Spring Boot project experience. If you're hiring for a <b>Java backend / software engineer</b> role, or want to collaborate on a project, I'd love to hear from you.
 </p><p align="center">
   <a href="mailto:sujeet.13kr@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
