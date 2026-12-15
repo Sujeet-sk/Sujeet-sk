@@ -139,7 +139,7 @@ B.E. in Electronics & Communication Engineering — Chandigarh University, Mohal
 
 ## 📊 GitHub Analytics
 
-<div align="center"><img height="165" src="https://streak-stats.demolab.com?user=Sujeet-sk&theme=radical&hide_border=true" alt="GitHub Streak" />
+<div align="center"><img height="165" src="https://streak-stats.demolab.com?user=Sujeet-sk&theme=radical&hide_border=true&v=2" alt="GitHub Streak" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sujeet-sk&layout=compact&hide_border=true&theme=radical&langs_count=8" alt="Top Languages" /></div><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header" alt="divider"/>
 
 ## 🤝 Let's Connect
