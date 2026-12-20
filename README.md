@@ -1,4 +1,3 @@
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sujeet%20Kumar&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=30&fontAlign=50&desc=Engineering%20Mindset%20%7C%20Software%20Craft&descSize=20&descAlignY=55" alt="header"/>
 
 <p align="center">
@@ -57,11 +56,11 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚖️ CodeJAE — Online Code Judge &nbsp;🚧 <em>In Progress</em></h3>
+      <h3>⚖️ CodeJAE — Online Judge &amp; Learning Platform &nbsp;🚧 <em>In Progress</em></h3>
       <p><em>Java · Spring Boot · Docker · Redis · MySQL · JWT · React</em></p>
-      <p>My flagship project: a full-stack online judge and coding practice platform. Java solutions are compiled, tested against predefined cases and graded into five verdicts (Accepted, Wrong Answer, Compilation Error, Runtime Error, Time Limit Exceeded), with a System Error status for internal failures. Submissions are queued in Redis, picked up by a background worker and run in a locked-down Docker container (no network, CPU/memory/process limits, dropped capabilities, non-root user). Spring Security and JWT protect the API, and the React front end uses the Monaco Editor.
-      <br><b>Currently building:</b> C++, C and Python execution support, a curated problem library and production deployment.
-      <br><a href="https://github.com/Sujeet-sk/CodeGavel">→ View Repository</a></p>
+      <p>My flagship project: a full-stack online judge and technical learning platform. Submissions are compiled, tested against hidden test cases and graded into verdicts (Accepted, Wrong Answer, Compilation Error, Runtime Error, Time Limit Exceeded), with a System Error status for internal failures. They are queued in Redis, picked up by a background worker and run in a locked-down Docker container (no network, CPU/memory/process limits, dropped capabilities, non-root user), with execution environments for Java, C, C++ and Python. Spring Security and JWT protect the API, and the React front end uses the Monaco Editor. The platform also includes chapter-based learning modules, a visual dry-run feature for understanding program execution, DSA and interview preparation sections, and contest and quiz interfaces, which are still being refined.
+      <br><b>Currently building:</b> the problem library, learning content, contests and quizzes, and the path to production deployment.
+      <br><a href="https://github.com/Sujeet-sk/CodeJAE">→ View Repository</a> <em>(private during development)</em></p>
     </td>
     <td width="50%" valign="top">
       <h3>
@@ -70,15 +69,15 @@ I'm looking for a team where I can contribute, learn from experienced engineers 
       </h3>
       <img src="https://img.shields.io/badge/Deployment-Live-059669?style=flat-square" alt="Live"/>
       <p><em>Java 21 · Spring Boot · React · Gemini AI · IndexedDB · Docker · Render</em></p>
-      <p>A full-stack AI-powered resume intelligence platform designed to help job seekers create, refine and manage professional resumes. Features resume-to-job-description matching, skill gap analysis, AI-assisted resume refinement, customizable resume templates and PDF export. An account-free workspace allows users to create and manage multiple company-specific resumes using browser-based storage. Built with a stateless Spring Boot REST API, a React frontend and Google Gemini AI integration, with the API key securely managed on the backend. Both frontend and backend are deployed on Render.
-      <br><br><a href="https://github.com/Sujeet-sk/RefyCV">→ View Repository</a></p>
+      <p>A full-stack AI-powered resume intelligence platform that helps job seekers analyze, create and manage professional resumes. It matches a resume against a job description, separates matched and missing technical skills with a deterministic score (a measure of skill alignment, not an ATS prediction), and uses Google Gemini for tailored improvement suggestions. Resumes can be imported from PDF, DOCX or TXT, built from 15 customizable templates with live preview and exported as PDF. An account-free workspace stores multiple company-specific resumes in the browser (IndexedDB), with search, duplicate, and JSON backup export and import. Built with a stateless Spring Boot REST API and a React frontend, with the Gemini API key kept on the backend. The frontend is deployed as a Render static site and the backend as a Docker-based Render web service.
+      <br><br><a href="https://refycv-frontend.onrender.com">→ Live Application</a> &nbsp;|&nbsp; <a href="https://github.com/Sujeet-sk/RefyCV">→ View Repository</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>👥 Employee Management System</h3>
       <p><em>Java · JDBC · MySQL · HikariCP · JUnit · Maven</em></p>
-      <p>An end-to-end CRUD and reporting application on a layered architecture (model / DAO / service / UI), backed by MySQL through a pooled JDBC connection. It features transactional department reassignment, a SQL aggregation report (per-department headcount, salary stats and payroll), parameterized queries and a JUnit-tested service layer.
+      <p>A console-based application on a layered architecture (model / DAO / service / UI), backed by MySQL through a pooled JDBC connection (HikariCP). It supports employee CRUD, department search, transactional department reassignment and SQL aggregation reports covering per-department headcount, average, minimum and maximum salary, and total payroll. It uses parameterized queries, input validation and duplicate-email handling, with nine passing JUnit 5 tests.
       <br><a href="https://github.com/Sujeet-sk/employee-management-system">→ View Repository</a></p>
     </td>
     <td width="50%" valign="top">
